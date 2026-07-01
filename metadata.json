@@ -1,0 +1,6 @@
+{
+  "name": "Spatial Mind AI Creative Canvas",
+  "description": "An interactive spatial whiteboard for structured brainstorming, mind-mapping, and idea expansion powered by Gemini.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
